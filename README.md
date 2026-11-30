@@ -343,6 +343,10 @@ De plus, la limite en champ faible newtonien F = G M₁ M₂ / r² est formellem
 
 La totalité de la chaîne déductive repose sur **53 Pull Requests validées et intégrées au dépôt officiel de physique mathématique de Lean 4 ([`leanprover-community/physlib`](https://github.com/leanprover-community/physlib))**.
 
+<details>
+<summary><b>🔬 Contributions Physlib (53 PRs Fusionnées) (8 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | Étape Yang–Mills | Fondement Mathématique | PRs Fusionnées dans Physlib | Modules YM Associés |
 | :---: | :--- | :--- | :--- |
 | **Étape 1** | Loi d'aire, pas axiaux et degré universel Degree = 12 | **[#1987](https://github.com/leanprover-community/physlib/pull/1987)** (pas FCC/BCC → Degree = 12), **[#1986](https://github.com/leanprover-community/physlib/pull/1986)** (commutation axiale orthogonale), **[#1961](https://github.com/leanprover-community/physlib/pull/1961)** (réseaux de Bravais en dimension d) | [`AdjDegree.lean`](src/AdjDegree.lean), [`CubeAreaLaw.lean`](src/CubeAreaLaw.lean), [`AreaLawBound.lean`](src/AreaLawBound.lean) |
@@ -354,11 +358,17 @@ La totalité de la chaîne déductive repose sur **53 Pull Requests validées et
 | **Étape 7** | Pont Hamiltonien maître, cube ouvert Sturm–Liouville NRS³ et gap inconditionnel | **[#1689](https://github.com/leanprover-community/physlib/pull/1689)** (chaîne avec conditions aux bords ouvertes), **[#1725](https://github.com/leanprover-community/physlib/pull/1725)** & **[#1756](https://github.com/leanprover-community/physlib/pull/1756)** (cube ouvert à liaisons fortes NRS³) | [`HamiltonianBridge.lean`](src/HamiltonianBridge.lean) |
 | **Étape 8** | Pont gravitationnel, masse effective à liaisons fortes et couplage de Planck | **[#1724](https://github.com/leanprover-community/physlib/pull/1724)**, **[#1734](https://github.com/leanprover-community/physlib/pull/1734)** (courbure E''(0) = 2ta², α_G = Λ²(C²−1)/M_P²) | [`GravitationalBridge.lean`](src/GravitationalBridge.lean) |
 
+</details>
+
 *Traité formel complet :* Voir [**Fondations Canoniques dans Physlib (53 PRs Fusionnées)**](docs/FUNDAMENTACION_CANONICA_PHYSLIB_50_PRS.md).
 
 ---
 
 ## 📚 Catalogue des modules Lean
+
+<details>
+<summary><b>📚 Catalogue des modules Lean (51 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Module Source | Théorème Certifié en Lean 4 | Signification Mathématique / Physique | Statut Kernel |
 | :--- | :--- | :--- | :---: |
@@ -414,6 +424,8 @@ La totalité de la chaîne déductive repose sur **53 Pull Requests validées et
 | [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) | `erase_N_bekenstein_bits_landauer` | Effacer N bits de Bekenstein coûte au moins N unités de Landauer (`k_B T_GH ln 2`) | `0 sorry` |
 | [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) | `ym_bekenstein_landauer_unified` | **Chaîne complète unifiée :** C_M(4) > 0 ⟹ Écart de Masse YM + Bekenstein–Hawking + Landauer + α_G | `0 sorry` |
 
+</details>
+
 *Note :* Les 15 modules auxiliaires internes (`Axial*.lean`, `ClusterBound.lean`, `PolymerBound.lean`, `SlabFin.lean`, `SlabInsert.lean`, `TreeBound.lean`, `Z2*.lean`) compilent également sans `sorry` en tant que dépendances directes des théorèmes ci-dessus.
 
 ---
@@ -432,6 +444,10 @@ Pour approfondir les développements analytiques et les démonstrations formelle
 ---
 
 ## 🏛️ La mosaïque
+
+<details>
+<summary><b>🏛️ La mosaïque (16 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Dépôt | Objet |
 |:---|:---|
@@ -452,9 +468,15 @@ Pour approfondir les développements analytiques et les démonstrations formelle
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
 | [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
 
+</details>
+
 ---
 
 ## ⏱️ Chronologie
+
+<details>
+<summary><b>⏱️ Chronologie (5 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Année | Résultat | Étape |
 |:---:|:---|:---:|
@@ -463,6 +485,8 @@ Pour approfondir les développements analytiques et les démonstrations formelle
 | **1961–73** | Landauer (coût d'effacement) ; Bekenstein et Hawking (entropie d'horizon) | 9 |
 | **1974–75** | Wilson (loi d'aire) ; Kogut et Susskind (hamiltonien sur réseau) | 1, 7 |
 | **2000** | Jaffe et Witten : problème du millénaire de Yang–Mills | 6, 7 |
+
+</details>
 
 ---
 
