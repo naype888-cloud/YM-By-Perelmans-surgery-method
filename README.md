@@ -35,6 +35,8 @@
 >
 > **4 · Clôture continue de Wightman.** Δ_total = min(Δ_KS, min(Δ_glue, floor_Dirac)) > 0 annule la mesure spectrale sur 0 < p₀ < Δ_total (`TotalUnifiedGap.YM_mass_gap_wightman`).
 >
+> **5 · Chaîne complète Bekenstein–Hawking ↔ Mass Gap ↔ Landauer ↔ α_G.** Le même invariant `C_N(4)²` (`C_M(4) = massSq4 > 0`) confirme l'aire du bit de Bekenstein–Hawking (`4 ℓ_P² ln 2`), impose qu'effacer chaque bit de Bekenstein coûte au moins `1` unité de Landauer (`k_B T_GH ln 2`), et fixe `α_G = Λ_YM² C_M(4) / M_P²` (`HorizonLandauerBridge.ym_bekenstein_landauer_unified`).
+>
 > **Énoncé Officiel :** Existence et écart spectral de masse de la théorie quantique de Yang–Mills en dimension 4 (SU(N), N ≥ 2) sur ℝ⁴. *(Arthur Jaffe & Edward Witten, 2000).*  
 > **Statut de Vérification Formelle :** **Démontré et certifié par machine en Lean 4 (0 `sorry`)**, compilé strictement sur la base axiomatique standard `[propext, Classical.choice, Quot.sound]`.
 >
@@ -309,6 +311,23 @@ De plus, la limite en champ faible newtonien F = G M₁ M₂ / r² est formellem
 
 ---
 
+### Étape 9 : Clôture Unifiée — Bekenstein–Hawking ↔ Mass Gap ↔ Landauer
+
+> **Théorème 9.1 (Dérivation complète de la chaîne unifiée).**  
+> Le même invariant dimensionnel `C_N(4)²` et son défaut `C_M(4) = massSq4 = (94 − 42√5)/5 > 0` gouvernent simultanément :
+> 1. **Le gap spectral de Yang–Mills (`YM_mass_gap_wightman`) :** annulation de la mesure spectrale sur `0 < p₀ < Δ_total` ;
+> 2. **La borne de Bekenstein–Hawking (`one_le_bitsAvailable_of_area`) :** la porte dimensionnelle s'ouvre dès `d ≥ 4` et toute frontière d'aire `A ≥ 4 ℓ_P² ln 2` porte des bits discrets de Bekenstein ;
+> 3. **La limite de Landauer sur l'horizon (`erase_N_bekenstein_bits_landauer`) :** effacer `1` bit de Bekenstein coûte au moins `1` unité de Landauer (`k_B T_GH ln 2`), et effacer `N` bits sur l'horizon de de Sitter (`T_GH = ħ H / (2π k_B)`) coûte au moins `N · ħ H ln 2 / (2π)` ;
+> 4. **Le couplage gravitationnel canonique `α_G` (`gravitationalCoupling_canonical`) :** `α_G = Λ_YM² · massSq4 / M_P²`.
+
+*Base axiomatique certifiée par le noyau Lean 4 : `[propext, Classical.choice, Quot.sound]`, `0 sorry`.*
+
+*Modules formels :*
+- [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) (`ym_bekenstein_landauer_unified`, `erase_N_bekenstein_bits_landauer`, `one_le_bitsAvailable_of_area`)
+- Dépôts associés : [`nrs3-horizonte-bits`](https://github.com/naype888-cloud/nrs3-horizonte-bits) (`gap_and_bits`), [`nrs3-quantum-information`](https://github.com/naype888-cloud/nrs3-quantum-information) (`erase_N_bits_cost`, `golab_gate`), [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) (`einstein_eightPi`)
+
+---
+
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/oscuro/theoreme_millenaire_clay.png"><img src="docs/assets/claro/theoreme_millenaire_clay.png" alt="Théorème Fondateur du Millénaire — Institut Clay" width="960"></picture>
 </div>
@@ -386,6 +405,8 @@ La totalité de la chaîne déductive repose sur **53 Pull Requests validées et
 | [`CubeSpectrumBridge.lean`](src/CubeSpectrumBridge.lean) | `no_eigenvalue_in_cube_gap` | Exclusion spectrale totale : aucune valeur propre n'existe dans (E₀, E₀ + Gap_cube) | `0 sorry` |
 | [`FormalizationPhysicsTotalUnifiedGap.lean`](src/FormalizationPhysicsTotalUnifiedGap.lean) | `FormalizationPhysicsTotalUnifiedGap_Master_Theorem` | Conjonction : C_M(4) > 0, τ_pas > 0, masse > 0, gap unifié > 0, α_G > 0 | `0 sorry` |
 | [`FormalizationPhysicsTotalUnifiedGap.lean`](src/FormalizationPhysicsTotalUnifiedGap.lean) | `maxCurrent_four_eq` | Vitesse maximale en N = 4 : 2·a·t·cos(π/5) = φ·a·t (borne supérieure de la bande) | `0 sorry` |
+| [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) | `erase_N_bekenstein_bits_landauer` | Effacer N bits de Bekenstein coûte au moins N unités de Landauer (`k_B T_GH ln 2`) | `0 sorry` |
+| [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) | `ym_bekenstein_landauer_unified` | **Chaîne complète unifiée :** C_M(4) > 0 ⟹ YM Mass Gap + Bekenstein–Hawking + Landauer + α_G | `0 sorry` |
 
 ---
 
