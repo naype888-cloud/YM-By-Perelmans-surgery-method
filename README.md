@@ -63,6 +63,7 @@
 * **Fibre et Szegő :** [`FibreSurgery.lean`](src/FibreSurgery.lean) (`massFn_floor_pos`) et [`TotalUnifiedGap.lean`](src/TotalUnifiedGap.lean) (`massSq4_pos`, `massSq4_lt_szego`).
 * **Pont Kogut–Susskind → Wightman :** [`KogutSusskindBridge.lean`](src/KogutSusskindBridge.lean) (`kogut_susskind_clay_master_bridge`, `YM_mass_gap_wightman`).
 * **Pont gravitationnel :** [`GravitationalBridge.lean`](src/GravitationalBridge.lean) (`gravitationalCoupling_defectMass`, `newton_force_of_defect_masses`).
+* **Chaîne complète (Bekenstein–Hawking ↔ Mass Gap ↔ Landauer ↔ Gravité) :** [`HorizonLandauerBridge.lean`](src/HorizonLandauerBridge.lean) (`ym_bekenstein_landauer_unified`, `0 sorry`) : le même invariant `C_N(4)²` et son défaut `C_M(4) = massSq4 > 0` ferment simultanément l'écart de masse de Yang–Mills, ouvrent la porte des bits de Bekenstein–Hawking (`4 ℓ_P² ln 2`) sur l'horizon (voir [`nrs3-horizonte-bits`](https://github.com/naype888-cloud/nrs3-horizonte-bits), `gap_and_bits`), imposent le coût d'effacement de Landauer (`k_B T_GH ln 2` par bit, voir [`nrs3-quantum-information`](https://github.com/naype888-cloud/nrs3-quantum-information), `erase_N_bits_cost`), et fixent le couplage gravitationnel `α_G = Λ_YM² C_M(4) / M_P²` ([`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity)).
 
 ---
 
